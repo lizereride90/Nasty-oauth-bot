@@ -1,4 +1,4 @@
-# ⚡ Discord Bot Template
+# ⚡ Nasty oauth bot
 
 A production-ready, scalable Discord bot built with **discord.js v14**, **MongoDB**, and a fully modular architecture. No fluff — just clean code that works.
 
